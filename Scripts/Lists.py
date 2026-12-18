@@ -279,3 +279,97 @@ matrix_1 = create_safety_table(3, 4)
 print(modify_specific_cell(2 , 3, matrix_1, 88))
 print(modify_specific_cell(1 , 3, matrix_1, 4))
 print(modify_specific_cell(0 , 1, matrix_1, 4))
+
+print("Excersise number 7")
+
+#Ordered intersection without duplicates between two lists
+lista_a = [4, 2, 7, 2, 9, 4, 1, 7]
+lista_b = [2, 8, 4, 10, 7, 2, 5]
+
+print(lista_a[4] in lista_b, "sss")
+
+def common_elements(array_a, array_b):
+    merged_but_no_mixed = []
+
+    for item in array_a:
+        if item in array_b and item not in merged_but_no_mixed:
+            merged_but_no_mixed.append(item)
+
+    return merged_but_no_mixed
+
+print(common_elements(lista_a, lista_b))
+
+print("Excersise number 8")
+
+seq = ['A', 'A', 'A', 'B', 'B', 'A']
+
+def compress_sequence(sequence):
+    dual_matrix = []
+    for item in sequence:
+        (key, value) = item, sequence.count(item)
+        if (key, value) not in dual_matrix:
+            dual_matrix.append( (key, value))
+
+
+    return dual_matrix
+
+print(compress_sequence(seq))
+
+from collections import Counter
+
+def comp_sequence(sequence):
+    counter = Counter(sequence)
+    return [(item, counter[item]) for item in  dict.fromkeys(sequence)]
+
+print(comp_sequence(seq))
+
+print("Excersise number 9")
+
+people = ['Ana', 'Luis', 'Sofía', 'Mateo', "Carlos", "Eddy"]
+def delete_in_round(players, k):
+    if not players: return []
+    if k < 1: raise ValueError("k must be at least 1")
+
+    active = players.copy()
+    losers = []
+    pointer = 0
+
+    while len(active) > 1:
+        pointer = (pointer + (k -1)) % len(active)
+        losers.append(active.pop(pointer))
+
+    return f"Eliminated: {losers}", f"winner: {active}"
+
+print(delete_in_round(people, 3))
+
+import random
+from collections import Counter
+
+def simulate_streaks(number_of_tosses):
+    if not isinstance(number_of_tosses, int): return None
+    if number_of_tosses <= 0: return None
+    # if number_of_tosses == 1: return None
+
+
+    list_of_tosses = []
+
+    for i in range(number_of_tosses):
+        list_of_tosses.append(random.randint(0, 1))
+    print("----------", list_of_tosses)
+
+    counter = Counter(list_of_tosses)
+    print(counter, "this")
+
+    a =  counter.most_common(1)
+
+    if a[0][0] == 1:
+        msg = "Heads"
+        rate_of_heads = (a[0][1]/number_of_tosses)* 100
+    else:
+        msg = "tails"
+        rate_of_heads = ((number_of_tosses-a[0][1] )/ number_of_tosses)* 100
+
+    return f"The longest toss is: {msg}, and the rate of heads is: {round(rate_of_heads, 2)}"
+
+
+print(simulate_streaks(20))
