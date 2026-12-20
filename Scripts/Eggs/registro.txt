@@ -1,2 +1,5 @@
 Inicio del registro
 Nueva entrada
+0: This is the line 0
+1: This is the line 1
+2: This is the line 2

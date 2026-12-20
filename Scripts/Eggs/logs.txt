@@ -1,0 +1,7 @@
+[2026-12-19 10:00:01] INFO: Sistema iniciado correctamente
+[2026-12-19 10:05:14] WARNING: Uso de memoria al 80%
+[2026-12-19 10:12:30] ERROR: No se pudo conectar a la base de datos
+[2026-12-19 10:15:00] INFO: Reintentando conexión...
+[2026-12-19 10:15:05] ERROR: Tiempo de espera agotado (Timeout)
+[2026-12-19 10:20:45] INFO: Conexión establecida en modo respaldo
+[2026-12-19 10:25:10] ERROR: Archivo de configuración corrupto
