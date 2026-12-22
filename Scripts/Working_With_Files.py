@@ -89,6 +89,7 @@ with shelve.open(db_path) as db:
 import pprint
 config = {'host': 'localhost', 'puerto': 8080, 'modulos': ['auth', 'logs']}
 formatted_text = "config" + pprint.pformat(config) + "\n"
+print(formatted_text)
 
 with open(r"d:\Ciberseguridad\Scripts\Eggs\config_generada.py", "w", encoding="utf-8") as f:
     f.write(formatted_text)
@@ -285,7 +286,7 @@ with shelve.open("scores") as db:
     for key, value in db.items():
         print(f"{key}: {value}")
 # --------------------------------------------
-print("exercise #14".center(50, "-"))
+print("exercise #15".center(50, "-"))
 
 with shelve.open("scores") as db:
     if db.get("Boris"):
@@ -295,3 +296,109 @@ with shelve.open("scores") as db:
         print("la clave no existe")
 
     print(dict(db))
+
+# --------------------------------------------
+print("exercise #16".center(50, "-"))
+config = {
+    "app": {
+        "nombre": "GestorLogs",
+        "version": "1.2.0",
+        "debug": True
+    },
+    "rutas": {
+        "entrada": "logs/app.log",
+        "salida": "reportes/errores.txt",
+        "respaldos": ["backup_1", "backup_2"]
+    },
+    "red": {
+        "host": "127.0.0.1",
+        "puertos":[2020, 8000, 8030],
+        "timeout": 30
+    }
+}
+
+formatted_text = "config=" + pprint.pformat(config) + "\n"
+ruta = Path(r"D:\Ciberseguridad\Scripts\config_data.py")
+with open(ruta, "w", encoding="utf-8") as doc:
+    doc.write(formatted_text)
+
+import config_data
+
+print(config_data.config["app"]["nombre"])
+print(config_data.config["red"]["puertos"][1])
+# --------------------------------------------
+print("exercise #17".center(50, "-"))
+ruta = Path(r"D:\Ciberseguridad\Scripts\Eggs\Editable_One.txt")
+ruta_x = Path(r"D:\Ciberseguridad\Scripts\Eggs\Edited_One.txt")
+marcador = ["ADJECTIVE", "NOUN", "VERB", "ADVERB"]
+with open(ruta, "r", encoding="utf-8") as doc:
+    content = doc.readlines()
+    for line in content:
+        words = line.split()
+        new_line = []
+        for word in words:
+            if word in marcador:
+                new_line.append(word.replace(f"{word}", "Hello"))
+            else:
+                new_line.append(word)
+        with open(ruta_x, "a", encoding="utf-8") as l:
+            l.write(" ".join(new_line) + "\n")
+
+# --------------------------------------------
+# from pathlib import Path
+# import re
+
+# ruta = Path(r"D:\Ciberseguridad\Scripts\Eggs")
+# patron = input("Ingresa el patrón regex a buscar: ")
+# hello_regex = re.compile(patron, re.I)
+
+# for doc in ruta.glob("*.txt"):
+#     with open(doc, "r", encoding="utf-8") as c:
+#         for num_linea, linea in enumerate(c, start=1):
+#             if hello_regex.search(linea):
+#                 print(
+#                     f"Nombre del documento: {doc.name}\n"
+#                     f"Número de línea: {num_linea}\n"
+#                     f"Línea: {linea.rstrip()}\n"
+#                 )
+# --------------------------------------------
+print("exercise #19".center(50, "-"))
+ruta = Path(r"D:\Ciberseguridad\Scripts\Eggs\Listas_ejemplo")
+combined = []
+for doc in ruta.glob("*.txt"):
+    with open(doc, "r", encoding="utf-8") as c:
+        for word in c.readlines():
+            clean_word = word.strip()
+            if clean_word not in combined:
+                combined.append(clean_word)
+
+print(combined)
+#-----------------------------------
+print("exercise #20".center(50, "-"))
+import examen_modelo
+import random
+n_exams = 3
+n_QA = 6
+ruta = Path(r"D:\Ciberseguridad\Scripts\Eggs\examenes")
+
+for i in range(n_exams):
+    QqAa= list(examen_modelo.preguntas_respuestas.items())
+    muestra = dict(random.sample(QqAa, n_QA) )
+
+    archive_q = ruta / f"exam_{i+1}"
+    archive_a = ruta / f"answers_{i+1}"
+    with open(archive_q, "w", encoding="utf-8") as ques:
+        ques.write("")
+    with open(archive_a, "w", encoding="utf-8") as ans:
+        ans.write("")
+
+    for q, a in muestra.items():
+        with open(archive_q, "a", encoding="utf-8") as ques:
+            ques.write(q + "\nR.-\n")
+        with open(archive_a, "a", encoding="utf-8") as ans:
+            ans.write(a + "\n")
+
+
+
+
+

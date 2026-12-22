@@ -1,0 +1,22 @@
+preguntas_respuestas = {
+    "¿Cuál es la capital de Bolivia?": "Sucre",
+    "¿Cuál es la capital de Argentina?": "Buenos Aires",
+    "¿Cuál es la capital de Perú?": "Lima",
+    "¿Cuál es la capital de Chile?": "Santiago",
+    "¿Cuál es la capital de Colombia?": "Bogotá",
+    "¿Cuál es la capital de Ecuador?": "Quito",
+    "¿Cuál es la capital de Brasil?": "Brasilia",
+    "¿Cuál es la capital de Uruguay?": "Montevideo",
+    "¿Cuál es la capital de Paraguay?": "Asunción",
+    "¿Cuál es la capital de Venezuela?": "Caracas",
+    "¿Cuál es la capital de México?": "Ciudad de México",
+    "¿Cuál es la capital de España?": "Madrid",
+    "¿Cuál es la capital de Francia?": "París",
+    "¿Cuál es la capital de Italia?": "Roma",
+    "¿Cuál es la capital de Alemania?": "Berlín",
+    "¿Cuál es la capital de Japón?": "Tokio",
+    "¿Cuál es la capital de Canadá?": "Ottawa",
+    "¿Cuál es la capital de Australia?": "Canberra",
+    "¿Cuál es la capital de Egipto?": "El Cairo",
+    "¿Cuál es la capital de India?": "Nueva Delhi"
+}
