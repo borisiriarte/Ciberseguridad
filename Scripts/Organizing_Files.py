@@ -60,3 +60,63 @@ b = archived_folder / "app.log"
 
 if a.exists():
     shutil.move(a, b)
+
+# 4.- Eliminacion segura y precauciones shutil.rmtree()
+
+# os.unlink(path) elimina un archivo/ riesgo medio(irreversible)
+# os.rmdir(path) elimina una carpeta vacia/ riesgo bajo-medio
+# shutil.rmtree(path) elimina carpeta, subcarpetas y archivos/ riesgo alto(irreversible)
+# send2trash.send2trash(path) envia a la papelera(modulo externo)/ mas seguro para scripts
+
+
+base_dir = Path(r"D:\Ciberseguridad\Scripts\Orginizing_files")
+elimination_folder = base_dir / "elimination"
+temp_archive = elimination_folder / "temp_analisis.txt"
+
+if os.path.exists(temp_archive):
+    os.unlink(temp_archive)
+
+empty_folder = elimination_folder / "empty_folder"
+if os.path.isdir(empty_folder) and not os.listdir(empty_folder):
+    os.rmdir(empty_folder)
+
+# Evita borrar si no existe o si coincide con una ruta raíz
+test_folder = elimination_folder / "sandbox_borrar"
+if os.path.isdir(test_folder):
+    shutil.rmtree(test_folder)
+
+
+# 5.- Comprimir y extraer archivos zipfile
+import zipfile
+from pathlib import Path
+
+base_dir = Path(r"D:\Ciberseguridad\Scripts\Orginizing_files")
+zip_path = base_dir / "zip_files"
+aim_path = zip_path / "report_pachage.zip" #Esto lo crea despues
+
+# Crear Zip con compresion deflate
+with zipfile.ZipFile(aim_path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
+    for archive in Path(zip_path).glob("*.txt"):
+        zf.write(archive, arcname=archive.name)
+
+# Leer nombres y extraer de forma segura
+destination_extraction = (base_dir / "extracted_reports").resolve()
+destination_extraction.mkdir(exist_ok=True)
+
+with zipfile.ZipFile(aim_path, "r") as zf:
+    print("Content: ", zf.infolist())
+    for info in zf.infolist():
+        objective = (destination_extraction / info.filename).resolve()
+        if destination_extraction in objective.parents:
+            zf.extract(info, path=destination_extraction)
+
+# 6.- Conexión con el proyecto PDF paranoia del capítulo
+
+def search_pdf(root):
+    found = []
+    for folder, _, archives in os.walk(root):
+        for name in archives:
+            if name.lower().endswith(".pdf") and not name.endswith("_encrypted.pdf"):
+                found.append(os.path.join(folder, name))
+    return found
+
