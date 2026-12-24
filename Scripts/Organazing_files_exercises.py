@@ -1,6 +1,7 @@
 import os
 from pathlib import Path
 import shutil
+import zipfile
 
 
 origin = os.getcwd()
@@ -187,7 +188,42 @@ for dirpath, dirnames, filenames in os.walk(exercise_12_path):
         if file.lower().endswith((".bak", ".pdf")):
             print(current_path / file)
 
+def buscar_archivos(ruta_raiz, extensiones=(".pdf", ".bak"), carpetas_ignoradas={"__pycache__", ".git"}):
+    raiz = Path(ruta_raiz).resolve()
+    encontrados = []
+
+    for dirpath, dirnames, filenames in os.walk(raiz):
+        # Podamos dirnames in-place para que os.walk() ni siquiera entre en ellas
+        dirnames[:] = [d for d in dirnames if d not in carpetas_ignoradas]
+
+        for archivo in filenames:
+            if archivo.lower().endswith(extensiones):
+                ruta_completa = Path(dirpath) / archivo
+                encontrados.append(ruta_completa)
+                print(ruta_completa)
+
+    return encontrados
+
+# Ejemplo de uso
+resultados = buscar_archivos("exercise_12")
+print(f"\nTotal encontrados: {len(resultados)}")
 # --------------------------------------------
 print("exercise #13".center(50, "-"))
+exercise_13_path = origin_path / "exercise_13"
+zip_path = exercise_13_path / "backup.zip"
+
+ignored_folders = {".git", "_pychache_"}
+
+with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
+    for dirpath, dirnames, filenames in os.walk(exercise_13_path):
+        current_path = Path(dirpath)
+        relative_path = current_path.relative_to(exercise_13_path)
+
+        #Verify if .git or _pycache_ are in any part in the current path
+        if any(part.lower() in ignored_folders for part in current_path.parts):
+            continue
+        for file in filenames:
+            if file.lower().endswith((".txt", ".pdf", ".py")):
+                zf.write(current_path / file, arcname=relative_path / file)
 # --------------------------------------------
 print("exercise #14".center(50, "-"))
