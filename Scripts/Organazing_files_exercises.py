@@ -90,17 +90,103 @@ copy_tree_folder = origin_path / "copy_tree"
 ct_origin_path = copy_tree_folder / "a_origin"
 ct_backup_path = copy_tree_folder / "b_backup"
 
-shutil.copytree(ct_origin_path, ct_backup_path,dirs_exist_ok=True)
+if ct_origin_path.exists():
+    shutil.copytree(ct_origin_path, ct_backup_path,dirs_exist_ok=True)
+    print(f"Updated backup on: {ct_backup_path}")
+else:
+    print("b_backup folder does not exists.")
 # --------------------------------------------
 print("exercise #8".center(50, "-"))
+def dry_run(o_folder, r_folder, prefix, d_r):
+    DRY_RUN = d_r #Cambia a False cuando quieras ejecutar la copia real
+
+    base_folder = o_folder
+    receiving_folder = r_folder
+
+    if not base_folder.exists():
+        print("La carpeta de evidencias no existe")
+    elif DRY_RUN:
+        print(f"[DRY_RUN] Clonando árbol: {base_folder} -> {receiving_folder}")
+        for item in base_folder.rglob("*"):
+            relative_destinantion = item.relative_to(base_folder)
+            final_path = receiving_folder / relative_destinantion
+            if item.is_file():
+                state = "SOBRESCRIBIR" if final_path.exists() else "COPIAR"
+                print(f"[{state}] {item.name} -> {final_path}")
+    else:
+        shutil.copytree(base_folder, receiving_folder, dirs_exist_ok=True)
+        print(f"Respaldo completado en: {receiving_folder}")
+
 # --------------------------------------------
 print("exercise #9".center(50, "-"))
+exercise_9_path = origin_path / "exercise_9"
+exercise_9_path.mkdir(exist_ok=True)
+
+try:
+    from send2trash import send2trash
+except ImportError:
+    send2trash = None
+
+temp_file = exercise_9_path / "temp_file.txt"
+if temp_file.exists():
+    if send2trash is not None:
+        send2trash(temp_file)
+        print(f"File send to trash: ", {temp_file.name})
+    else:
+        print("Warning: 'send2trash' is not installed. File was not deleted for security reasons")
 # --------------------------------------------
 print("exercise #10".center(50, "-"))
+exercise_10_path = origin_path / "exercise_10"
+exercise_10_path.mkdir(exist_ok=True)
+
+items = os.listdir(exercise_10_path)
+print(items)
+
+if exercise_10_path.exists():
+    for item_name in items:
+        folder_path = exercise_10_path / item_name
+        try:
+            folder_path.rmdir()
+            print(f"Deleted folder: {item_name}")
+        except OSError:
+            pass
+
 # --------------------------------------------
 print("exercise #11".center(50, "-"))
+exercise_11_path = origin_path / "exercise_11"
+
+items = os.listdir(exercise_11_path)
+inventory_path = {}
+
+for dirpath, dirnames, filenames in os.walk(exercise_11_path):
+    current_path = Path(dirpath)
+    level = len(current_path.relative_to(exercise_11_path).parts)
+
+    inventory_path.setdefault(level, {"folders": 0, "files": 0})
+    inventory_path[level]["folders"] += len(dirnames)
+    inventory_path[level]["files"] += len(filenames)
+
+for level in sorted(inventory_path):
+    data = inventory_path[level]
+    print(f"Level {level}: {data['folders']} folders, {data['files']} files")
+
+print(inventory_path)
 # --------------------------------------------
 print("exercise #12".center(50, "-"))
+exercise_12_path = origin_path / "exercise_12"
+ignored_folders = {".git", "_pychache_"}
+
+for dirpath, dirnames, filenames in os.walk(exercise_12_path):
+    current_path = Path(dirpath)
+
+    #Verify if .git or _pycache_ are in any part in the current path
+    if any(part.lower() in ignored_folders for part in current_path.parts):
+        continue
+
+    for file in filenames:
+        if file.lower().endswith((".bak", ".pdf")):
+            print(current_path / file)
+
 # --------------------------------------------
 print("exercise #13".center(50, "-"))
 # --------------------------------------------
