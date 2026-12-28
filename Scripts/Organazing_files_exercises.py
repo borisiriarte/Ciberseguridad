@@ -227,3 +227,56 @@ with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
                 zf.write(current_path / file, arcname=relative_path / file)
 # --------------------------------------------
 print("exercise #14".center(50, "-"))
+exercise_14_path = origin_path / "exercise_14"
+zip_path = exercise_14_path / "excluded.zip"
+
+ignored_files = (".txt", ".py")
+
+with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
+    for dirpath, dirnames, filenames in os.walk(exercise_14_path):
+        current_path = Path(dirpath)
+        relative_path = current_path.relative_to(exercise_14_path)
+
+        for file in filenames:
+            if not file.lower().endswith(ignored_files):
+                zf.write(current_path/file, arcname=relative_path/file)
+
+# --------------------------------------------
+print("exercise #15".center(50, "-"))
+exercise_15_path = origin_path / "exercise_15"
+folder_extraction_path = (exercise_15_path).resolve()
+folder_extraction_path.mkdir(exist_ok=True)
+zip_to_extract_path = exercise_15_path / "backup.zip"
+
+with zipfile.ZipFile(zip_to_extract_path, "r") as zf:
+    for info in zf.infolist():
+        objective = (folder_extraction_path / info.filename).resolve()
+        if folder_extraction_path in objective.parents:
+            zf.extract(info, path=folder_extraction_path)
+
+# --------------------------------------------
+print("exercise #16".center(50, "-"))
+exercise_16_path = (origin_path / "exercise_12").resolve()
+exercise_16_path.mkdir(exist_ok=True)
+
+umbral = 100 * 1024 * 1024 
+
+for dirpath, dirnames, filenames in os.walk(exercise_16_path):
+    current_path = Path(dirpath)
+    for file in filenames:
+        file_path = current_path / file
+        size = os.path.getsize(current_path / file)
+
+        if size > umbral:
+            print(f"{file_path} -> {size} bytes")
+
+# --------------------------------------------
+print("exercise #17".center(50, "-"))
+# --------------------------------------------
+print("exercise #18".center(50, "-"))
+# --------------------------------------------
+print("exercise #19".center(50, "-"))
+# --------------------------------------------
+print("exercise #20".center(50, "-"))
+
+
