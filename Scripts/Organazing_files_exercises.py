@@ -272,8 +272,65 @@ for dirpath, dirnames, filenames in os.walk(exercise_16_path):
 
 # --------------------------------------------
 print("exercise #17".center(50, "-"))
+exercise_17_path = (origin_path / "exercise_11").resolve()
+base = exercise_17_path
+
+parent_path = Path()
+tamaños = {}
+conteos = {}
+
+for dirpath, dirnames, filenames in os.walk(base):
+    current_path = Path(dirpath).resolve()
+
+    if current_path == base:
+        continue
+
+    relation_dir = current_path.relative_to(base).parts
+    carpeta_raiz = f"folder {relation_dir[0]}"
+
+
+    tamaños.setdefault(f"folder {relation_dir[0]}", 0)
+    conteos.setdefault(f"folder {relation_dir[0]}", 0)
+
+
+    tamaños[f"folder {relation_dir[0]}"] += sum(os.path.getsize((current_path / file)) for file in filenames )
+    conteos[f"folder {relation_dir[0]}"] += len(filenames)
+
+if tamaños:
+    key_t, val_t = max(tamaños.items(), key = lambda x:x[1])
+    key_c, val_c = max(conteos.items(), key = lambda x:x[1])
+
+    print(f"La carpeta con mas archivos fue: {key_c}: {val_c}")
+    print(f"La carpeta con el mayor peso fue: {key_t}: {val_t}")
+else:
+    print("No se encontraron subcarpetas")
+
 # --------------------------------------------
 print("exercise #18".center(50, "-"))
+root_path = Path(origin_path / "exercise_17").resolve()
+zip_path = Path(origin_path / "exercise_18").resolve()
+root_path.mkdir(exist_ok=True)
+zip_path.mkdir(exist_ok=True)
+
+archivos_zip = [item for item in zip_path.iterdir() if item.is_file() and item.name.lower().endswith(".zip")]
+
+if not archivos_zip:
+    shutil.make_archive(f"{zip_path / "carpeta_1"}", "zip", root_dir=root_path)
+else:
+    file_name= Path(archivos_zip[-1].name)
+    new_number = int(file_name.stem[-1]) + 1
+
+    new_name_file = file_name.stem[:-1] + f"{new_number}"
+
+    shutil.make_archive(f"{zip_path / f"{new_name_file}"}", "zip", root_dir=root_path)
+
+# if total_archivos_zip == 0:
+#     shutil.make_archive()
+
+
+
+
+
 # --------------------------------------------
 print("exercise #19".center(50, "-"))
 # --------------------------------------------
