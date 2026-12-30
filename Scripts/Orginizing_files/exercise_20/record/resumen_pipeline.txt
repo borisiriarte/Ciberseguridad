@@ -1,0 +1,6 @@
+=== EJECUCIÓN PIPELINE (2026-12-29 22:49:28) ===
+Estado final: Faliure
+Archivos procesados con éxito: 0
+Rollback ejecutado: Sí
+Detalle de error: FileExistsError: Ya existe:  D:\Ciberseguridad\Scripts\Orginizing_files\exercise_20\processed\este_encrypted.pdf
+---------------------------------------------

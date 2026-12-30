@@ -1,0 +1,21 @@
+La biblioteca municipal del barrio norte tenía un reglamento no escrito que todos respetaban sin necesidad de carteles: después de las siete de la tarde, cuando los estudiantes se marchaban y solo quedaban tres personas en la sala de lectura, nadie podía hablar en voz alta, ni siquiera para pedir un lápiz.
+Tomás trabajaba allí desde hacía dos inviernos cubriendo el turno de cierre. Su tarea era sencilla: registrar las devoluciones de última hora, apagar las luces de los pasillos secundarios y asegurarse de que los tomos antiguos de la sección de historia local volvieran a sus vitrinas antes de echar llave a la puerta principal.
+Aquella noche de jueves, sin embargo, ocurrió algo que nunca había visto en sus registros. A las ocho menos diez, cuando afuera caía una llovizna helada y las calles estaban prácticamente desiertas, entró un hombre alto con un impermeable gris empapado y dejó sobre el mostrador un libro encuadernado en tela verde oscuro.
+—Vengo a devolver esto —dijo en voz baja, dejando el volumen con cuidado sobre la madera—. Me pasé un poco con la fecha.
+Tomás asintió, tomó el lector de código de barras y buscó la etiqueta en la contraportada. No había ningún código, ni sello de tinta azul de la biblioteca, ni ficha de préstamo pegada en la primera página. En su lugar, solo aparecía un número escrito a mano con pluma fuente: 1924.
+—Disculpe, señor, creo que se equivocó de lugar —comentó Tomás levantando la vista—. Este ejemplar no pertenece a nuestro catálogo.
+Pero cuando miró hacia el otro lado del mostrador, el hombre del impermeable gris ya no estaba. La puerta de entrada seguía cerrada por dentro con el pasador metálico echado, y el suelo de baldosa estaba completamente seco, sin una sola huella de agua.
+Tomás sintió un escalofrío leve en la nuca, aunque intentó convencerse de que el hombre había salido rápido mientras él miraba el libro y que simplemente no había escuchado la puerta. Aun así, por pura curiosidad, abrió el volumen por la mitad.
+Las páginas no estaban impresas con tipografía normal, sino escritas a mano con una caligrafía impecable y apretada. No era una novela ni un ensayo histórico; era una especie de crónica diaria de la misma biblioteca, fechada exactamente cien años atrás.
+Pasó varias hojas hacia adelante hasta llegar al final del cuaderno. La tinta de las últimas páginas parecía mucho más oscura, casi fresca. En el encabezado de la antepenúltima hoja leyó la fecha del día siguiente: viernes, 29 de diciembre.
+Frunció el ceño y leyó el primer párrafo con atención:
+«A las ocho de la noche, el encargado del turno de cierre encontró un libro verde sin código sobre el mostrador. Intentó buscar al dueño por los pasillos creyendo que seguía adentro, pero olvidó revisar la sala de archivos del sótano antes de apagar las luces principales.»
+El silencio de la sala se volvió de pronto pesado. Tomás miró hacia el pasillo que conducía a las escaleras del sótano, cuya puerta de madera estaba habitualmente cerrada con candado. Desde el otro lado, a unos quince metros de distancia, se escuchó el sonido claro y metálico de una llave girando en la cerradura desde adentro.
+Tomás no se movió de detrás del mostrador. Volvió a bajar la vista hacia el libro abierto y pasó lentamente a la última página escrita, donde apenas había tres líneas al final del margen:
+«Si decide bajar a investigar, encontrará la explicación de por qué este libro lleva un siglo buscando dueño. Si decide cerrar la puerta e irse a casa, mañana por la mañana todo volverá a estar exactamente como siempre.»
+El reloj de pared marcó las ocho en punto con un clic seco. Las luces del pasillo central parpadearon una vez y se apagaron, dejando encendida únicamente la pequeña lámpara verde sobre el mostrador, justo encima de las páginas abiertas.
+Si quieres que la siguiente parte sea todavía más extensa, dime:
+• Continuar con la decisión de Tomás o crear una historia nueva
+• Género (suspenso, ciencia ficción, fantasía oscura, realismo mágico)
+• Formato (relato completo o dividido por capítulos)
+Así la desarrollo con mucho más detalle.

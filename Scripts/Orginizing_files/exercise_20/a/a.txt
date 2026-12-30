@@ -1,0 +1,8 @@
+El mejor código se escribe cuando dejas de pelear con la pantalla y aceptas que casi todo es una mezcla de paciencia, café frío y un buen try/except.
+A veces uno abre un editor pensando que va a resolver el mundo en diez minutos y termina dos horas mirando una ruta mal escrita, un espacio de más o una expresión regular que juraba que iba a hacer match. Pero curiosamente ahí es donde se aprende de verdad: no en el tutorial perfecto, sino en el momento en que entiendes por qué falló y dejas el archivo más limpio que antes.
+Lo mismo pasa con las historias o los proyectos creativos: puedes tener la misma idea base mil veces, pero el ángulo, el ritmo y los detalles hacen que se sienta vivo. Al final, escribir —en código o en palabras— es solo ordenar el caos un poquito mejor que ayer.
+Si lo necesitas para algo concreto, dime:
+• Tema o formato (guion, correo, cuento, plantilla, código)
+• Extensión y tono
+• Uso final (prueba, publicación, tarea)
+Así lo ajusto exactamente a lo que buscas.

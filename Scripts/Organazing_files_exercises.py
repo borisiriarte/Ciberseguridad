@@ -2,6 +2,7 @@ import os
 from pathlib import Path
 import shutil
 import zipfile
+from datetime import datetime
 
 
 origin = os.getcwd()
@@ -327,13 +328,143 @@ else:
 # if total_archivos_zip == 0:
 #     shutil.make_archive()
 
-
-
-
-
 # --------------------------------------------
 print("exercise #19".center(50, "-"))
+root_path = Path(origin_path / "exercise_19").resolve()
+
+def fill_gap_file(ext: str, files_path: Path):
+    files_path.mkdir(exist_ok=True)
+
+    ranges = []
+    file_name = ""
+    for _,_, filenames in os.walk(files_path):
+        for file in filenames:
+            if file.lower().endswith(ext):
+                base, extension = os.path.splitext(file)
+                for i in range(len(base)):
+                    if base[i].isdigit():
+                        number = int(base[i:])
+                        num_len = len(base[i:])
+                        file_name = base[:i]
+                        ranges.append(number)
+                        break
+
+    for i in range(ranges[0] + 1, ranges[-1]):
+        nStr = str(i)
+
+        new_file_name = file_name + f"{i:0{num_len}d}" + ext
+        file_path = files_path / new_file_name
+
+        print(file_path)
+
+        with open(file_path, "a", encoding="utf-8") as f:
+            pass
+
+    return
+
+fill_gap_file(".txt", root_path)
+
+def fill_gap_file_1(ext: str, folder_path: Path):
+    folder_path.mkdir(exist_ok=True)
+    archivos_encontrados = []
+
+    # 1. Recolectar los archivos en la carpeta principal (sin subcarpetas)
+    for file_path in folder_path.iterdir():
+        if file_path.is_file() and file_path.suffix.lower() == ext.lower():
+            base = file_path.stem
+            for i in range(len(base)):
+                if base[i].isdigit():
+                    prefix = base[:i]
+                    num_str = base[i:]
+                    # Guardamos: (valor_numerico, largo_ceros, prefijo, ruta_actual)
+                    archivos_encontrados.append((int(num_str), len(num_str), prefix, file_path))
+                    break
+
+    # 2. Ordenar por el número real (1, 3, 5...) para evitar desórdenes
+    archivos_encontrados.sort(key=lambda item: item[0])
+
+    if not archivos_encontrados:
+        print("No se encontraron archivos numerados.")
+        return
+
+    # 3. Recorrer la secuencia esperada empezando desde el primer número (ej. 1)
+    esperado = archivos_encontrados[0][0]
+
+    for num_actual, ancho_ceros, prefix, ruta_actual in archivos_encontrados:
+        if num_actual != esperado:
+            nuevo_nombre = f"{prefix}{esperado:0{ancho_ceros}d}{ruta_actual.suffix}"
+            nueva_ruta = folder_path / nuevo_nombre
+
+            print(f"Renombrando: {ruta_actual.name} -> {nuevo_nombre}")
+            ruta_actual.rename(nueva_ruta)
+
+        esperado += 1
+
 # --------------------------------------------
 print("exercise #20".center(50, "-"))
+
+root_path = Path(origin_path / "exercise_20").resolve()
+destination_path = Path(root_path / "processed").resolve()
+root_path.mkdir(exist_ok=True)
+destination_path.mkdir(exist_ok=True)
+
+
+marca = marca = b"[ENCRYPTED]"
+
+created = []
+state = "Success"
+procesados = 0
+executed_rollback = False
+
+try:
+
+    for dirpath, dirnames, filenames in os.walk(root_path):
+        current_path = Path(dirpath).resolve()
+
+        for file in filenames:
+            lowFile = file.lower()
+            if lowFile.endswith(".pdf"):
+                if lowFile.startswith("enc_") or lowFile.endswith("_encrypted.pdf"):
+                    continue
+                base, ext = os.path.splitext(lowFile)
+                enc_file = base + "_encrypted" + ext
+
+                with open(current_path / file, "rb") as rf:
+                    original_data = rf.read()
+
+                if (destination_path / enc_file).exists():
+                    raise FileExistsError(f"Ya existe:  {destination_path /enc_file}")
+
+                with open(destination_path / enc_file, "wb") as wf :
+                    wf.write(marca + original_data)
+
+                created.append(destination_path/enc_file)
+
+                procesados += 1
+except Exception as error:
+    state = "Faliure"
+    detalle_error = f"{type(error).__name__}: {error}"
+    print(f"Error detectado: {error}. Iniciando rollback...")
+    for file in created:
+        file.unlink(missing_ok=True)
+
+    executed_rollback = True
+finally:
+    # Este bloque SIEMPRE se ejecuta, haya error o no
+    fecha_hora = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    record_path = root_path / "record" / "resumen_pipeline.txt"
+
+
+    lineas_resumen = [
+        f"=== EJECUCIÓN PIPELINE ({fecha_hora}) ===",
+        f"Estado final: {state}",
+        f"Archivos procesados con éxito: {procesados}",
+        f"Rollback ejecutado: {'Sí' if executed_rollback else 'No'}",
+        f"Detalle de error: {detalle_error}",
+        "-" * 45 + "\n"
+    ]
+
+    with open(record_path, "a", encoding="utf-8") as log_file:
+        log_file.write("\n".join(lineas_resumen))
 
 
