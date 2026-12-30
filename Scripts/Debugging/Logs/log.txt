@@ -1,0 +1,4 @@
+2026-12-30 12:36:54,604 - DEBUG - Intentando convertir puerto: '8080'
+2026-12-30 12:36:54,604 - INFO - Puerto válido cargado: 8080
+2026-12-30 12:36:54,604 - DEBUG - Intentando convertir puerto: 'abc'
+2026-12-30 12:36:54,604 - ERROR - No se pudo convertir el puerto a entero.

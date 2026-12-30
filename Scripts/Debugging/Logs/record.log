@@ -1,0 +1,169 @@
+2026-12-30 12:37:08,638 - DEBUG - Intentando convertir puerto: '8080'
+2026-12-30 12:37:08,638 - INFO - Puerto válido cargado: 8080
+2026-12-30 12:37:08,638 - DEBUG - Intentando convertir puerto: 'abc'
+2026-12-30 12:37:08,638 - ERROR - No se pudo convertir el puerto a entero.
+2026-12-30 12:37:20,477 - DEBUG - Intentando convertir puerto: '8080'
+2026-12-30 12:37:20,477 - INFO - Puerto válido cargado: 8080
+2026-12-30 12:37:20,477 - DEBUG - Intentando convertir puerto: 'abc'
+2026-12-30 12:37:20,477 - ERROR - No se pudo convertir el puerto a entero.
+2026-12-30 12:51:05,101 - DEBUG - Intentando convertir puerto: '8080'
+2026-12-30 12:51:05,102 - INFO - Puerto válido cargado: 8080
+2026-12-30 12:51:05,102 - DEBUG - Intentando convertir puerto: 'abc'
+2026-12-30 12:51:05,102 - ERROR - No se pudo convertir el puerto a entero.
+2026-12-30 12:52:00,560 - DEBUG - Intentando convertir puerto: '8080'
+2026-12-30 12:52:00,560 - INFO - Puerto válido cargado: 8080
+2026-12-30 12:52:00,560 - DEBUG - Intentando convertir puerto: 'abc'
+2026-12-30 12:52:00,560 - ERROR - No se pudo convertir el puerto a entero.
+2026-12-30 12:54:55,867 - DEBUG - Intentando convertir puerto: '8080'
+2026-12-30 12:54:55,867 - INFO - Puerto válido cargado: 8080
+2026-12-30 12:54:55,867 - DEBUG - Intentando convertir puerto: 'abc'
+2026-12-30 12:54:55,867 - ERROR - No se pudo convertir el puerto a entero.
+2026-12-30 13:03:48,547 - DEBUG - Intentando convertir puerto: '8080'
+2026-12-30 13:03:48,547 - INFO - Puerto válido cargado: 8080
+2026-12-30 13:03:48,547 - DEBUG - Intentando convertir puerto: 'abc'
+2026-12-30 13:03:48,548 - ERROR - No se pudo convertir el puerto a entero.
+2026-12-30 13:03:48,549 - WARNING - Aserción fallida: Invariante rota: saldo negativo (-30)
+2026-12-30 13:03:48,549 - ERROR - Fallo en dividir() usando logging.exception
+Traceback (most recent call last):
+  File "d:\Ciberseguridad\Scripts\Debugging.py", line 94, in <module>
+    dividir(10, 0)
+    ~~~~~~~^^^^^^^
+  File "d:\Ciberseguridad\Scripts\Debugging.py", line 91, in dividir
+    return a / b
+           ~~^~~
+ZeroDivisionError: division by zero
+2026-12-30 13:03:48,563 - ERROR - Traza capturada manualmente:
+Traceback (most recent call last):
+  File "d:\Ciberseguridad\Scripts\Debugging.py", line 94, in <module>
+    dividir(10, 0)
+    ~~~~~~~^^^^^^^
+  File "d:\Ciberseguridad\Scripts\Debugging.py", line 91, in dividir
+    return a / b
+           ~~^~~
+ZeroDivisionError: division by zero
+
+2026-12-30 13:03:48,658 - INFO - Intento de login usuario=admin token=eyJh...VCJ9
+2026-12-30 13:08:43,693 - DEBUG - Intentando convertir puerto: '8080'
+2026-12-30 13:08:43,693 - INFO - Puerto válido cargado: 8080
+2026-12-30 13:08:43,693 - DEBUG - Intentando convertir puerto: 'abc'
+2026-12-30 13:08:43,693 - ERROR - No se pudo convertir el puerto a entero.
+2026-12-30 13:08:43,695 - WARNING - Aserción fallida: Invariante rota: saldo negativo (-30)
+2026-12-30 13:08:43,695 - ERROR - Fallo en dividir() usando logging.exception
+Traceback (most recent call last):
+  File "d:\Ciberseguridad\Scripts\Debugging.py", line 94, in <module>
+    dividir(10, 0)
+    ~~~~~~~^^^^^^^
+  File "d:\Ciberseguridad\Scripts\Debugging.py", line 91, in dividir
+    return a / b
+           ~~^~~
+ZeroDivisionError: division by zero
+2026-12-30 13:08:43,708 - ERROR - Traza capturada manualmente:
+Traceback (most recent call last):
+  File "d:\Ciberseguridad\Scripts\Debugging.py", line 94, in <module>
+    dividir(10, 0)
+    ~~~~~~~^^^^^^^
+  File "d:\Ciberseguridad\Scripts\Debugging.py", line 91, in dividir
+    return a / b
+           ~~^~~
+ZeroDivisionError: division by zero
+
+2026-12-30 13:19:28,178 - DEBUG - Intentando convertir puerto: '8080'
+2026-12-30 13:19:28,178 - INFO - Puerto válido cargado: 8080
+2026-12-30 13:19:28,178 - DEBUG - Intentando convertir puerto: 'abc'
+2026-12-30 13:19:28,178 - ERROR - No se pudo convertir el puerto a entero.
+2026-12-30 13:19:28,180 - WARNING - Aserción fallida: Invariante rota: saldo negativo (-30)
+2026-12-30 13:19:28,180 - ERROR - Fallo en dividir() usando logging.exception
+Traceback (most recent call last):
+  File "d:\Ciberseguridad\Scripts\Debugging.py", line 94, in <module>
+    dividir(10, 0)
+    ~~~~~~~^^^^^^^
+  File "d:\Ciberseguridad\Scripts\Debugging.py", line 91, in dividir
+    return a / b
+           ~~^~~
+ZeroDivisionError: division by zero
+2026-12-30 13:19:28,192 - ERROR - Traza capturada manualmente:
+Traceback (most recent call last):
+  File "d:\Ciberseguridad\Scripts\Debugging.py", line 94, in <module>
+    dividir(10, 0)
+    ~~~~~~~^^^^^^^
+  File "d:\Ciberseguridad\Scripts\Debugging.py", line 91, in dividir
+    return a / b
+           ~~^~~
+ZeroDivisionError: division by zero
+
+2026-12-30 13:19:28,203 - INFO - Intento de login usuario=admin token=eyJh...VCJ9
+2026-12-30 13:20:21,393 - DEBUG - Intentando convertir puerto: '8080'
+2026-12-30 13:20:21,393 - INFO - Puerto válido cargado: 8080
+2026-12-30 13:20:21,393 - DEBUG - Intentando convertir puerto: 'abc'
+2026-12-30 13:20:21,393 - ERROR - No se pudo convertir el puerto a entero.
+2026-12-30 13:20:21,395 - WARNING - Aserción fallida: Invariante rota: saldo negativo (-30)
+2026-12-30 13:20:21,395 - ERROR - Fallo en dividir() usando logging.exception
+Traceback (most recent call last):
+  File "d:\Ciberseguridad\Scripts\Debugging.py", line 94, in <module>
+    dividir(10, 0)
+    ~~~~~~~^^^^^^^
+  File "d:\Ciberseguridad\Scripts\Debugging.py", line 91, in dividir
+    return a / b
+           ~~^~~
+ZeroDivisionError: division by zero
+2026-12-30 13:20:21,408 - ERROR - Traza capturada manualmente:
+Traceback (most recent call last):
+  File "d:\Ciberseguridad\Scripts\Debugging.py", line 94, in <module>
+    dividir(10, 0)
+    ~~~~~~~^^^^^^^
+  File "d:\Ciberseguridad\Scripts\Debugging.py", line 91, in dividir
+    return a / b
+           ~~^~~
+ZeroDivisionError: division by zero
+
+2026-12-30 13:20:21,419 - INFO - Intento de login usuario=admin token=eyJh...VCJ9
+2026-12-30 13:20:25,971 - DEBUG - Intentando convertir puerto: '8080'
+2026-12-30 13:20:25,971 - INFO - Puerto válido cargado: 8080
+2026-12-30 13:20:25,971 - DEBUG - Intentando convertir puerto: 'abc'
+2026-12-30 13:20:25,972 - ERROR - No se pudo convertir el puerto a entero.
+2026-12-30 13:20:25,973 - WARNING - Aserción fallida: Invariante rota: saldo negativo (-30)
+2026-12-30 13:20:25,973 - ERROR - Fallo en dividir() usando logging.exception
+Traceback (most recent call last):
+  File "d:\Ciberseguridad\Scripts\Debugging.py", line 94, in <module>
+    dividir(10, 0)
+    ~~~~~~~^^^^^^^
+  File "d:\Ciberseguridad\Scripts\Debugging.py", line 91, in dividir
+    return a / b
+           ~~^~~
+ZeroDivisionError: division by zero
+2026-12-30 13:20:25,986 - ERROR - Traza capturada manualmente:
+Traceback (most recent call last):
+  File "d:\Ciberseguridad\Scripts\Debugging.py", line 94, in <module>
+    dividir(10, 0)
+    ~~~~~~~^^^^^^^
+  File "d:\Ciberseguridad\Scripts\Debugging.py", line 91, in dividir
+    return a / b
+           ~~^~~
+ZeroDivisionError: division by zero
+
+2026-12-30 13:20:25,996 - INFO - Intento de login usuario=admin token=eyJh...VCJ9
+2026-12-30 13:20:31,602 - DEBUG - Intentando convertir puerto: '8080'
+2026-12-30 13:20:31,602 - INFO - Puerto válido cargado: 8080
+2026-12-30 13:20:31,602 - DEBUG - Intentando convertir puerto: 'abc'
+2026-12-30 13:20:31,602 - ERROR - No se pudo convertir el puerto a entero.
+2026-12-30 13:20:31,604 - WARNING - Aserción fallida: Invariante rota: saldo negativo (-30)
+2026-12-30 13:20:31,604 - ERROR - Fallo en dividir() usando logging.exception
+Traceback (most recent call last):
+  File "d:\Ciberseguridad\Scripts\Debugging.py", line 94, in <module>
+    dividir(10, 0)
+    ~~~~~~~^^^^^^^
+  File "d:\Ciberseguridad\Scripts\Debugging.py", line 91, in dividir
+    return a / b
+           ~~^~~
+ZeroDivisionError: division by zero
+2026-12-30 13:20:31,617 - ERROR - Traza capturada manualmente:
+Traceback (most recent call last):
+  File "d:\Ciberseguridad\Scripts\Debugging.py", line 94, in <module>
+    dividir(10, 0)
+    ~~~~~~~^^^^^^^
+  File "d:\Ciberseguridad\Scripts\Debugging.py", line 91, in dividir
+    return a / b
+           ~~^~~
+ZeroDivisionError: division by zero
+
+2026-12-30 13:20:31,627 - INFO - Intento de login usuario=admin token=eyJh...VCJ9
