@@ -1,0 +1,90 @@
+2026-12-30 22:13:14,202 - ERROR - Traza capturada manualmente:
+Traceback (most recent call last):
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 240, in <module>
+    divide_3(23,0)
+    ~~~~~~~~^^^^^^
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 237, in divide_3
+    return a/b
+           ~^~
+ZeroDivisionError: division by zero
+
+2026-12-30 22:28:39,465 - ERROR - Traza capturada manualmente:
+Traceback (most recent call last):
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 240, in <module>
+    divide_3(23,0)
+    ~~~~~~~~^^^^^^
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 237, in divide_3
+    return a/b
+           ~^~
+ZeroDivisionError: division by zero
+
+2026-12-30 22:29:15,253 - ERROR - Traza capturada manualmente:
+Traceback (most recent call last):
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 240, in <module>
+    divide_3(23,0)
+    ~~~~~~~~^^^^^^
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 237, in divide_3
+    return a/b
+           ~^~
+ZeroDivisionError: division by zero
+
+2026-12-30 22:32:02,999 - ERROR - Traza capturada manualmente:
+Traceback (most recent call last):
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 240, in <module>
+    divide_3(23,0)
+    ~~~~~~~~^^^^^^
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 237, in divide_3
+    return a/b
+           ~^~
+ZeroDivisionError: division by zero
+
+2026-12-30 22:32:43,478 - ERROR - Traza capturada manualmente:
+Traceback (most recent call last):
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 240, in <module>
+    divide_3(23,0)
+    ~~~~~~~~^^^^^^
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 237, in divide_3
+    return a/b
+           ~^~
+ZeroDivisionError: division by zero
+
+2026-12-30 22:37:48,184 - ERROR - Traza capturada manualmente:
+Traceback (most recent call last):
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 240, in <module>
+    divide_3(23,0)
+    ~~~~~~~~^^^^^^
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 237, in divide_3
+    return a/b
+           ~^~
+ZeroDivisionError: division by zero
+
+2026-12-30 22:38:29,283 - ERROR - Traza capturada manualmente:
+Traceback (most recent call last):
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 240, in <module>
+    divide_3(23,0)
+    ~~~~~~~~^^^^^^
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 237, in divide_3
+    return a/b
+           ~^~
+ZeroDivisionError: division by zero
+
+2026-12-30 22:39:54,312 - ERROR - Traza capturada manualmente:
+Traceback (most recent call last):
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 240, in <module>
+    divide_3(23,0)
+    ~~~~~~~~^^^^^^
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 237, in divide_3
+    return a/b
+           ~^~
+ZeroDivisionError: division by zero
+
+2026-12-30 22:41:19,010 - ERROR - Traza capturada manualmente:
+Traceback (most recent call last):
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 240, in <module>
+    divide_3(23,0)
+    ~~~~~~~~^^^^^^
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 237, in divide_3
+    return a/b
+           ~^~
+ZeroDivisionError: division by zero
+

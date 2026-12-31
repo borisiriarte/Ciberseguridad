@@ -12,31 +12,31 @@ debuggin_folder_path = os.getcwd()
 #_    Emite un mensaje de cada nivel: DEBUG, INFO, WARNING,
 #_    ERROR y CRITICAL.
 #_ ---------------------------------------------------
-logging.basicConfig(
-    level=logging.DEBUG,
-    format="%(asctime)s - %(levelname)s - %(message)s",
-    filename= rf"{debuggin_folder_path}\Logs\record_1.log"
-)
+# logging.basicConfig(
+#     level=logging.DEBUG,
+#     format="%(asctime)s - %(levelname)s - %(message)s",
+#     filename= rf"{debuggin_folder_path}\Logs\record_1.log"
+# )
 
-def divide(a, b) -> float:
-    logging.debug(f"Intentando dividir dos numeros {a} entre {b}")
-    if not isinstance(a, (int, float)) or not isinstance(b, (int, float)):
-        logging.critical(f"No es posible, y es peligroso")
-        return math.nan
+# def divide(a, b) -> float:
+#     logging.debug(f"Intentando dividir dos numeros {a} entre {b}")
+#     if not isinstance(a, (int, float)) or not isinstance(b, (int, float)):
+#         logging.critical(f"No es posible, y es peligroso")
+#         return math.nan
 
-    if a > 200 or b <-6:
-        logging.warning(f"Numeros fuera de los limites admitidos")
+#     if a > 200 or b <-6:
+#         logging.warning(f"Numeros fuera de los limites admitidos")
 
-    return float(a / b)
+#     return float(a / b)
 
-try:
-    result = divide(5,6)
-    logging.info(f"Division correcta, resultado: {result}")
-    divide(250, 2)
-    divide(5,"as")
-    divide(5,0)
-except ZeroDivisionError:
-    logging.error("No es posible dividir entre zero.")
+# try:
+#     result = divide(5,6)
+#     logging.info(f"Division correcta, resultado: {result}")
+#     divide(250, 2)
+#     divide(5,"as")
+#     divide(5,0)
+# except ZeroDivisionError:
+#     logging.error("No es posible dividir entre zero.")
 
 #_ ---------------------------------------------------
 #_ 2. Cambia el nivel de basicConfig a WARNING y vuelve a
@@ -180,6 +180,16 @@ except ValueError:
 #_ ---------------------------------------------------
 def withdraw_bank_balance(balance, amount):
     assert balance >= 0, f"Initial balance must be higher than zero"
+    new_balance = balance - amount
+    assert new_balance >= 0, f"Broken invariant: negative balance ({new_balance})"
+
+    return new_balance
+
+try:
+    print("Remaining balance: ", withdraw_bank_balance(100, 30))
+    withdraw_bank_balance(20,50)
+except AssertionError as e:
+    logging.warning(f"Failed assertion: {e}")
 
 #_ ---------------------------------------------------
 #_ 9. Escribe un bucle for de 1 a 1000 que acumule una suma
@@ -187,6 +197,11 @@ def withdraw_bank_balance(balance, amount):
 #_    el código, desde el editor) para detenerte únicamente
 #_    cuando i == 500 e inspecciona el valor acumulado.
 #_ ---------------------------------------------------
+import random
+suma = 0
+for i in range(1, 1001):
+    random_number = random.randint(2,45)
+    suma += random_number
 
 
 #_ ---------------------------------------------------
@@ -195,6 +210,14 @@ def withdraw_bank_balance(balance, amount):
 #_     completo usando logging.exception() y revisa que en el
 #_     log aparezca el traceback completo.
 #_ ---------------------------------------------------
+def divide_2(a:float, b:float) -> float:
+    return a/b
+
+try:
+    divide_2(23,0)
+except ZeroDivisionError:
+
+    logging.exception(f"Fallo en divide() usando logging.exception")
 
 
 #_ ---------------------------------------------------
@@ -203,6 +226,22 @@ def withdraw_bank_balance(balance, amount):
 #_     en un archivo separado llamado 'errores_criticos.log'
 #_     junto con un encabezado de fecha y hora.
 #_ ---------------------------------------------------
+import traceback
+logging.basicConfig(
+    level=logging.WARNING,
+    format="%(asctime)s - %(levelname)s - %(message)s",
+    filename= rf"{debuggin_folder_path}\Logs\errores_criticos.log",
+    force=True
+)
+def divide_3(a:float, b:float) -> float:
+    return a/b
+
+try:
+    divide_3(23,0)
+except ZeroDivisionError:
+
+    traza = traceback.format_exc()
+    logging.error(f"Traza capturada manualmente:\n{traza}")
 
 
 #_ ---------------------------------------------------
@@ -212,6 +251,14 @@ def withdraw_bank_balance(balance, amount):
 #_     y q (quit) para encontrar un bug si la lista está vacía.
 #_ ---------------------------------------------------
 
+def calcular_promedio(lista):
+    if not lista: return 0
+    # breakpoint()
+    avrg = sum(lista)/len(lista)
+    return avrg
+
+(calcular_promedio([1,6,4,3,2,6,2,1,7,8,2,9]))
+(calcular_promedio([]))
 
 #_ ---------------------------------------------------
 #_ 13. Crea una función log_seguro(usuario, password, token)
@@ -219,6 +266,20 @@ def withdraw_bank_balance(balance, amount):
 #_     la contraseña en texto plano y enmascarando el token
 #_     (muestra solo los primeros 4 y últimos 4 caracteres).
 #_ ---------------------------------------------------
+logging.basicConfig(
+    level=logging.DEBUG,
+    format="%(asctime)s - %(levelname)s - %(message)s",
+    filename= rf"{debuggin_folder_path}\Logs\errores_criticos_1.log",
+    force=True
+)
+
+def log_seguro(user, password, token):
+    enc_token = f"{token[:4]}...{token[-4:]}" if len(token) > 8 else "***"
+    print(enc_token)
+
+    logging.info(f"Login attemps, user={user} token={enc_token}")
+
+log_seguro("Boris", "asdf123", "boris1098934aminadsa")
 
 
 #_ ---------------------------------------------------

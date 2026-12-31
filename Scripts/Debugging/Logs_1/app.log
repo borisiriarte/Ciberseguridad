@@ -21,7 +21,7 @@
 2026-12-30 20:06:57,789 - DEBUG - Intentando convertir str a int: '30'
 2026-12-30 20:06:57,789 - DEBUG - Intentando convertir str a int: 'Hola'
 2026-12-30 20:06:57,789 - ERROR - No se puedo convertir a numero entero
-2026-12-30 20:06:57,789 - DEBUG - Antes: a='34' <class 'str'>, b='54' <class 'str'>, c='7' <class 'str'> 
+2026-12-30 20:06:57,789 - DEBUG - Antes: a='34' <class 'str'>, b='54' <class 'str'>, c='7' <class 'str'>
 2026-12-30 20:06:57,789 - DEBUG - Después -> suma=95 <class 'int'>
 2026-12-30 20:06:57,789 - DEBUG - Intentando validar puerto '443'
 2026-12-30 20:06:57,789 - INFO - -------------------------
@@ -32,3 +32,263 @@
 2026-12-30 20:06:57,789 - WARNING - Puerto fuera de rango estandar: 70000
 2026-12-30 20:06:57,789 - DEBUG - Intentando validar puerto 'ssh'
 2026-12-30 20:06:57,789 - ERROR - No se puedo validar el puerto
+2026-12-30 22:09:17,492 - WARNING - This shit is gonna break down
+2026-12-30 22:09:17,492 - DEBUG - Intentando convertir str a int: '25'
+2026-12-30 22:09:17,492 - DEBUG - Intentando convertir str a int: '30'
+2026-12-30 22:09:17,492 - DEBUG - Intentando convertir str a int: 'Hola'
+2026-12-30 22:09:17,492 - ERROR - No se puedo convertir a numero entero
+2026-12-30 22:09:17,492 - DEBUG - Antes: a='34' <class 'str'>, b='54' <class 'str'>, c='7' <class 'str'> 
+2026-12-30 22:09:17,492 - DEBUG - Después -> suma=95 <class 'int'>
+2026-12-30 22:09:17,493 - DEBUG - Intentando validar puerto '443'
+2026-12-30 22:09:17,493 - INFO - -------------------------
+2026-12-30 22:09:17,493 - INFO - Puerto valido cargado: 443
+2026-12-30 22:09:17,493 - DEBUG - Intentando validar puerto '0'
+2026-12-30 22:09:17,493 - WARNING - Puerto fuera de rango estandar: 0
+2026-12-30 22:09:17,493 - DEBUG - Intentando validar puerto '70000'
+2026-12-30 22:09:17,493 - WARNING - Puerto fuera de rango estandar: 70000
+2026-12-30 22:09:17,493 - DEBUG - Intentando validar puerto 'ssh'
+2026-12-30 22:09:17,493 - ERROR - No se puedo validar el puerto
+2026-12-30 22:09:17,493 - WARNING - Failed assertion: Broken invariant: negative balance (-30)
+2026-12-30 22:09:17,495 - ERROR - Fallo en divide() usando logging.exception
+Traceback (most recent call last):
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 217, in <module>
+    divide_2(23,0)
+    ~~~~~~~~^^^^^^
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 214, in divide_2
+    return a/b
+           ~^~
+ZeroDivisionError: division by zero
+2026-12-30 22:13:14,187 - WARNING - This shit is gonna break down
+2026-12-30 22:13:14,187 - DEBUG - Intentando convertir str a int: '25'
+2026-12-30 22:13:14,188 - DEBUG - Intentando convertir str a int: '30'
+2026-12-30 22:13:14,188 - DEBUG - Intentando convertir str a int: 'Hola'
+2026-12-30 22:13:14,188 - ERROR - No se puedo convertir a numero entero
+2026-12-30 22:13:14,188 - DEBUG - Antes: a='34' <class 'str'>, b='54' <class 'str'>, c='7' <class 'str'> 
+2026-12-30 22:13:14,188 - DEBUG - Después -> suma=95 <class 'int'>
+2026-12-30 22:13:14,188 - DEBUG - Intentando validar puerto '443'
+2026-12-30 22:13:14,188 - INFO - -------------------------
+2026-12-30 22:13:14,188 - INFO - Puerto valido cargado: 443
+2026-12-30 22:13:14,188 - DEBUG - Intentando validar puerto '0'
+2026-12-30 22:13:14,188 - WARNING - Puerto fuera de rango estandar: 0
+2026-12-30 22:13:14,188 - DEBUG - Intentando validar puerto '70000'
+2026-12-30 22:13:14,188 - WARNING - Puerto fuera de rango estandar: 70000
+2026-12-30 22:13:14,188 - DEBUG - Intentando validar puerto 'ssh'
+2026-12-30 22:13:14,188 - ERROR - No se puedo validar el puerto
+2026-12-30 22:13:14,188 - WARNING - Failed assertion: Broken invariant: negative balance (-30)
+2026-12-30 22:13:14,189 - ERROR - Fallo en divide() usando logging.exception
+Traceback (most recent call last):
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 217, in <module>
+    divide_2(23,0)
+    ~~~~~~~~^^^^^^
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 214, in divide_2
+    return a/b
+           ~^~
+ZeroDivisionError: division by zero
+2026-12-30 22:28:39,451 - WARNING - This shit is gonna break down
+2026-12-30 22:28:39,451 - DEBUG - Intentando convertir str a int: '25'
+2026-12-30 22:28:39,451 - DEBUG - Intentando convertir str a int: '30'
+2026-12-30 22:28:39,451 - DEBUG - Intentando convertir str a int: 'Hola'
+2026-12-30 22:28:39,451 - ERROR - No se puedo convertir a numero entero
+2026-12-30 22:28:39,451 - DEBUG - Antes: a='34' <class 'str'>, b='54' <class 'str'>, c='7' <class 'str'> 
+2026-12-30 22:28:39,451 - DEBUG - Después -> suma=95 <class 'int'>
+2026-12-30 22:28:39,451 - DEBUG - Intentando validar puerto '443'
+2026-12-30 22:28:39,451 - INFO - -------------------------
+2026-12-30 22:28:39,451 - INFO - Puerto valido cargado: 443
+2026-12-30 22:28:39,451 - DEBUG - Intentando validar puerto '0'
+2026-12-30 22:28:39,451 - WARNING - Puerto fuera de rango estandar: 0
+2026-12-30 22:28:39,451 - DEBUG - Intentando validar puerto '70000'
+2026-12-30 22:28:39,451 - WARNING - Puerto fuera de rango estandar: 70000
+2026-12-30 22:28:39,451 - DEBUG - Intentando validar puerto 'ssh'
+2026-12-30 22:28:39,451 - ERROR - No se puedo validar el puerto
+2026-12-30 22:28:39,451 - WARNING - Failed assertion: Broken invariant: negative balance (-30)
+2026-12-30 22:28:39,453 - ERROR - Fallo en divide() usando logging.exception
+Traceback (most recent call last):
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 217, in <module>
+    divide_2(23,0)
+    ~~~~~~~~^^^^^^
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 214, in divide_2
+    return a/b
+           ~^~
+ZeroDivisionError: division by zero
+2026-12-30 22:29:15,237 - WARNING - This shit is gonna break down
+2026-12-30 22:29:15,237 - DEBUG - Intentando convertir str a int: '25'
+2026-12-30 22:29:15,237 - DEBUG - Intentando convertir str a int: '30'
+2026-12-30 22:29:15,237 - DEBUG - Intentando convertir str a int: 'Hola'
+2026-12-30 22:29:15,237 - ERROR - No se puedo convertir a numero entero
+2026-12-30 22:29:15,237 - DEBUG - Antes: a='34' <class 'str'>, b='54' <class 'str'>, c='7' <class 'str'> 
+2026-12-30 22:29:15,237 - DEBUG - Después -> suma=95 <class 'int'>
+2026-12-30 22:29:15,237 - DEBUG - Intentando validar puerto '443'
+2026-12-30 22:29:15,237 - INFO - -------------------------
+2026-12-30 22:29:15,237 - INFO - Puerto valido cargado: 443
+2026-12-30 22:29:15,237 - DEBUG - Intentando validar puerto '0'
+2026-12-30 22:29:15,237 - WARNING - Puerto fuera de rango estandar: 0
+2026-12-30 22:29:15,237 - DEBUG - Intentando validar puerto '70000'
+2026-12-30 22:29:15,238 - WARNING - Puerto fuera de rango estandar: 70000
+2026-12-30 22:29:15,238 - DEBUG - Intentando validar puerto 'ssh'
+2026-12-30 22:29:15,238 - ERROR - No se puedo validar el puerto
+2026-12-30 22:29:15,238 - WARNING - Failed assertion: Broken invariant: negative balance (-30)
+2026-12-30 22:29:15,239 - ERROR - Fallo en divide() usando logging.exception
+Traceback (most recent call last):
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 217, in <module>
+    divide_2(23,0)
+    ~~~~~~~~^^^^^^
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 214, in divide_2
+    return a/b
+           ~^~
+ZeroDivisionError: division by zero
+2026-12-30 22:32:02,983 - WARNING - This shit is gonna break down
+2026-12-30 22:32:02,983 - DEBUG - Intentando convertir str a int: '25'
+2026-12-30 22:32:02,983 - DEBUG - Intentando convertir str a int: '30'
+2026-12-30 22:32:02,984 - DEBUG - Intentando convertir str a int: 'Hola'
+2026-12-30 22:32:02,984 - ERROR - No se puedo convertir a numero entero
+2026-12-30 22:32:02,984 - DEBUG - Antes: a='34' <class 'str'>, b='54' <class 'str'>, c='7' <class 'str'> 
+2026-12-30 22:32:02,984 - DEBUG - Después -> suma=95 <class 'int'>
+2026-12-30 22:32:02,984 - DEBUG - Intentando validar puerto '443'
+2026-12-30 22:32:02,984 - INFO - -------------------------
+2026-12-30 22:32:02,984 - INFO - Puerto valido cargado: 443
+2026-12-30 22:32:02,984 - DEBUG - Intentando validar puerto '0'
+2026-12-30 22:32:02,984 - WARNING - Puerto fuera de rango estandar: 0
+2026-12-30 22:32:02,984 - DEBUG - Intentando validar puerto '70000'
+2026-12-30 22:32:02,984 - WARNING - Puerto fuera de rango estandar: 70000
+2026-12-30 22:32:02,984 - DEBUG - Intentando validar puerto 'ssh'
+2026-12-30 22:32:02,984 - ERROR - No se puedo validar el puerto
+2026-12-30 22:32:02,984 - WARNING - Failed assertion: Broken invariant: negative balance (-30)
+2026-12-30 22:32:02,985 - ERROR - Fallo en divide() usando logging.exception
+Traceback (most recent call last):
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 217, in <module>
+    divide_2(23,0)
+    ~~~~~~~~^^^^^^
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 214, in divide_2
+    return a/b
+           ~^~
+ZeroDivisionError: division by zero
+2026-12-30 22:32:43,463 - WARNING - This shit is gonna break down
+2026-12-30 22:32:43,463 - DEBUG - Intentando convertir str a int: '25'
+2026-12-30 22:32:43,463 - DEBUG - Intentando convertir str a int: '30'
+2026-12-30 22:32:43,463 - DEBUG - Intentando convertir str a int: 'Hola'
+2026-12-30 22:32:43,463 - ERROR - No se puedo convertir a numero entero
+2026-12-30 22:32:43,463 - DEBUG - Antes: a='34' <class 'str'>, b='54' <class 'str'>, c='7' <class 'str'> 
+2026-12-30 22:32:43,463 - DEBUG - Después -> suma=95 <class 'int'>
+2026-12-30 22:32:43,463 - DEBUG - Intentando validar puerto '443'
+2026-12-30 22:32:43,463 - INFO - -------------------------
+2026-12-30 22:32:43,463 - INFO - Puerto valido cargado: 443
+2026-12-30 22:32:43,463 - DEBUG - Intentando validar puerto '0'
+2026-12-30 22:32:43,463 - WARNING - Puerto fuera de rango estandar: 0
+2026-12-30 22:32:43,463 - DEBUG - Intentando validar puerto '70000'
+2026-12-30 22:32:43,463 - WARNING - Puerto fuera de rango estandar: 70000
+2026-12-30 22:32:43,463 - DEBUG - Intentando validar puerto 'ssh'
+2026-12-30 22:32:43,463 - ERROR - No se puedo validar el puerto
+2026-12-30 22:32:43,464 - WARNING - Failed assertion: Broken invariant: negative balance (-30)
+2026-12-30 22:32:43,465 - ERROR - Fallo en divide() usando logging.exception
+Traceback (most recent call last):
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 217, in <module>
+    divide_2(23,0)
+    ~~~~~~~~^^^^^^
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 214, in divide_2
+    return a/b
+           ~^~
+ZeroDivisionError: division by zero
+2026-12-30 22:37:48,169 - WARNING - This shit is gonna break down
+2026-12-30 22:37:48,169 - DEBUG - Intentando convertir str a int: '25'
+2026-12-30 22:37:48,169 - DEBUG - Intentando convertir str a int: '30'
+2026-12-30 22:37:48,169 - DEBUG - Intentando convertir str a int: 'Hola'
+2026-12-30 22:37:48,169 - ERROR - No se puedo convertir a numero entero
+2026-12-30 22:37:48,169 - DEBUG - Antes: a='34' <class 'str'>, b='54' <class 'str'>, c='7' <class 'str'> 
+2026-12-30 22:37:48,169 - DEBUG - Después -> suma=95 <class 'int'>
+2026-12-30 22:37:48,169 - DEBUG - Intentando validar puerto '443'
+2026-12-30 22:37:48,169 - INFO - -------------------------
+2026-12-30 22:37:48,170 - INFO - Puerto valido cargado: 443
+2026-12-30 22:37:48,170 - DEBUG - Intentando validar puerto '0'
+2026-12-30 22:37:48,170 - WARNING - Puerto fuera de rango estandar: 0
+2026-12-30 22:37:48,170 - DEBUG - Intentando validar puerto '70000'
+2026-12-30 22:37:48,170 - WARNING - Puerto fuera de rango estandar: 70000
+2026-12-30 22:37:48,170 - DEBUG - Intentando validar puerto 'ssh'
+2026-12-30 22:37:48,170 - ERROR - No se puedo validar el puerto
+2026-12-30 22:37:48,170 - WARNING - Failed assertion: Broken invariant: negative balance (-30)
+2026-12-30 22:37:48,171 - ERROR - Fallo en divide() usando logging.exception
+Traceback (most recent call last):
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 217, in <module>
+    divide_2(23,0)
+    ~~~~~~~~^^^^^^
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 214, in divide_2
+    return a/b
+           ~^~
+ZeroDivisionError: division by zero
+2026-12-30 22:38:29,268 - WARNING - This shit is gonna break down
+2026-12-30 22:38:29,268 - DEBUG - Intentando convertir str a int: '25'
+2026-12-30 22:38:29,268 - DEBUG - Intentando convertir str a int: '30'
+2026-12-30 22:38:29,268 - DEBUG - Intentando convertir str a int: 'Hola'
+2026-12-30 22:38:29,268 - ERROR - No se puedo convertir a numero entero
+2026-12-30 22:38:29,268 - DEBUG - Antes: a='34' <class 'str'>, b='54' <class 'str'>, c='7' <class 'str'> 
+2026-12-30 22:38:29,268 - DEBUG - Después -> suma=95 <class 'int'>
+2026-12-30 22:38:29,268 - DEBUG - Intentando validar puerto '443'
+2026-12-30 22:38:29,268 - INFO - -------------------------
+2026-12-30 22:38:29,268 - INFO - Puerto valido cargado: 443
+2026-12-30 22:38:29,268 - DEBUG - Intentando validar puerto '0'
+2026-12-30 22:38:29,268 - WARNING - Puerto fuera de rango estandar: 0
+2026-12-30 22:38:29,268 - DEBUG - Intentando validar puerto '70000'
+2026-12-30 22:38:29,268 - WARNING - Puerto fuera de rango estandar: 70000
+2026-12-30 22:38:29,268 - DEBUG - Intentando validar puerto 'ssh'
+2026-12-30 22:38:29,268 - ERROR - No se puedo validar el puerto
+2026-12-30 22:38:29,268 - WARNING - Failed assertion: Broken invariant: negative balance (-30)
+2026-12-30 22:38:29,270 - ERROR - Fallo en divide() usando logging.exception
+Traceback (most recent call last):
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 217, in <module>
+    divide_2(23,0)
+    ~~~~~~~~^^^^^^
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 214, in divide_2
+    return a/b
+           ~^~
+ZeroDivisionError: division by zero
+2026-12-30 22:39:54,297 - WARNING - This shit is gonna break down
+2026-12-30 22:39:54,297 - DEBUG - Intentando convertir str a int: '25'
+2026-12-30 22:39:54,297 - DEBUG - Intentando convertir str a int: '30'
+2026-12-30 22:39:54,297 - DEBUG - Intentando convertir str a int: 'Hola'
+2026-12-30 22:39:54,297 - ERROR - No se puedo convertir a numero entero
+2026-12-30 22:39:54,297 - DEBUG - Antes: a='34' <class 'str'>, b='54' <class 'str'>, c='7' <class 'str'> 
+2026-12-30 22:39:54,297 - DEBUG - Después -> suma=95 <class 'int'>
+2026-12-30 22:39:54,297 - DEBUG - Intentando validar puerto '443'
+2026-12-30 22:39:54,297 - INFO - -------------------------
+2026-12-30 22:39:54,297 - INFO - Puerto valido cargado: 443
+2026-12-30 22:39:54,297 - DEBUG - Intentando validar puerto '0'
+2026-12-30 22:39:54,297 - WARNING - Puerto fuera de rango estandar: 0
+2026-12-30 22:39:54,297 - DEBUG - Intentando validar puerto '70000'
+2026-12-30 22:39:54,297 - WARNING - Puerto fuera de rango estandar: 70000
+2026-12-30 22:39:54,297 - DEBUG - Intentando validar puerto 'ssh'
+2026-12-30 22:39:54,297 - ERROR - No se puedo validar el puerto
+2026-12-30 22:39:54,297 - WARNING - Failed assertion: Broken invariant: negative balance (-30)
+2026-12-30 22:39:54,299 - ERROR - Fallo en divide() usando logging.exception
+Traceback (most recent call last):
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 217, in <module>
+    divide_2(23,0)
+    ~~~~~~~~^^^^^^
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 214, in divide_2
+    return a/b
+           ~^~
+ZeroDivisionError: division by zero
+2026-12-30 22:41:18,995 - WARNING - This shit is gonna break down
+2026-12-30 22:41:18,995 - DEBUG - Intentando convertir str a int: '25'
+2026-12-30 22:41:18,995 - DEBUG - Intentando convertir str a int: '30'
+2026-12-30 22:41:18,995 - DEBUG - Intentando convertir str a int: 'Hola'
+2026-12-30 22:41:18,995 - ERROR - No se puedo convertir a numero entero
+2026-12-30 22:41:18,995 - DEBUG - Antes: a='34' <class 'str'>, b='54' <class 'str'>, c='7' <class 'str'> 
+2026-12-30 22:41:18,995 - DEBUG - Después -> suma=95 <class 'int'>
+2026-12-30 22:41:18,995 - DEBUG - Intentando validar puerto '443'
+2026-12-30 22:41:18,995 - INFO - -------------------------
+2026-12-30 22:41:18,995 - INFO - Puerto valido cargado: 443
+2026-12-30 22:41:18,995 - DEBUG - Intentando validar puerto '0'
+2026-12-30 22:41:18,995 - WARNING - Puerto fuera de rango estandar: 0
+2026-12-30 22:41:18,995 - DEBUG - Intentando validar puerto '70000'
+2026-12-30 22:41:18,995 - WARNING - Puerto fuera de rango estandar: 70000
+2026-12-30 22:41:18,995 - DEBUG - Intentando validar puerto 'ssh'
+2026-12-30 22:41:18,995 - ERROR - No se puedo validar el puerto
+2026-12-30 22:41:18,995 - WARNING - Failed assertion: Broken invariant: negative balance (-30)
+2026-12-30 22:41:18,997 - ERROR - Fallo en divide() usando logging.exception
+Traceback (most recent call last):
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 217, in <module>
+    divide_2(23,0)
+    ~~~~~~~~^^^^^^
+  File "d:\Ciberseguridad\Scripts\Debuggin_exercises.py", line 214, in divide_2
+    return a/b
+           ~^~
+ZeroDivisionError: division by zero
