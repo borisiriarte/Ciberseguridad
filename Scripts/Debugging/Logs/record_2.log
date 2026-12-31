@@ -1,0 +1,3 @@
+2026-12-30 18:53:36,822 - WARNING - Numeros fuera de los limites admitidos
+2026-12-30 18:53:36,822 - CRITICAL - No es posible, y es peligroso
+2026-12-30 18:53:36,822 - ERROR - No es posible dividir entre zero.

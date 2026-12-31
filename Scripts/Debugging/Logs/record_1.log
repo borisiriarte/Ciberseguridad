@@ -1,0 +1,81 @@
+2026-12-30 18:44:46,902 - DEBUG - Intentando dividir dos numeros 5 entre 6
+2026-12-30 18:44:46,902 - CRITICAL - No es posible, y es peligroso
+2026-12-30 18:44:46,902 - INFO - Division correcta, resultado: nan
+2026-12-30 18:44:46,902 - DEBUG - Intentando dividir dos numeros 250 entre 2
+2026-12-30 18:44:46,902 - CRITICAL - No es posible, y es peligroso
+2026-12-30 18:44:46,902 - DEBUG - Intentando dividir dos numeros 5 entre as
+2026-12-30 18:44:46,902 - CRITICAL - No es posible, y es peligroso
+2026-12-30 18:44:46,902 - DEBUG - Intentando dividir dos numeros 5 entre 0
+2026-12-30 18:44:46,902 - CRITICAL - No es posible, y es peligroso
+2026-12-30 18:51:34,858 - DEBUG - Intentando dividir dos numeros 5 entre 6
+2026-12-30 18:51:34,858 - INFO - Division correcta, resultado: 0.8333333333333334
+2026-12-30 18:51:34,858 - DEBUG - Intentando dividir dos numeros 250 entre 2
+2026-12-30 18:51:34,858 - WARNING - Numeros fuera de los limites admitidos
+2026-12-30 18:51:34,858 - DEBUG - Intentando dividir dos numeros 5 entre as
+2026-12-30 18:51:34,858 - CRITICAL - No es posible, y es peligroso
+2026-12-30 18:51:34,858 - DEBUG - Intentando dividir dos numeros 5 entre 0
+2026-12-30 18:51:34,858 - ERROR - No es posible dividir entre zero.
+2026-12-30 18:51:34,858 - DEBUG - Intentando dividir dos numeros 5 entre 6
+2026-12-30 18:51:34,858 - INFO - Division correcta, resultado: 0.8333333333333334
+2026-12-30 18:51:34,858 - DEBUG - Intentando dividir dos numeros 250 entre 2
+2026-12-30 18:51:34,858 - WARNING - Numeros fuera de los limites admitidos
+2026-12-30 18:51:34,858 - DEBUG - Intentando dividir dos numeros 5 entre as
+2026-12-30 18:51:34,859 - CRITICAL - No es posible, y es peligroso
+2026-12-30 18:51:34,859 - DEBUG - Intentando dividir dos numeros 5 entre 0
+2026-12-30 18:51:34,859 - ERROR - No es posible dividir entre zero.
+2026-12-30 18:52:04,683 - DEBUG - Intentando dividir dos numeros 5 entre 6
+2026-12-30 18:52:04,683 - INFO - Division correcta, resultado: 0.8333333333333334
+2026-12-30 18:52:04,683 - DEBUG - Intentando dividir dos numeros 250 entre 2
+2026-12-30 18:52:04,683 - WARNING - Numeros fuera de los limites admitidos
+2026-12-30 18:52:04,683 - DEBUG - Intentando dividir dos numeros 5 entre as
+2026-12-30 18:52:04,683 - CRITICAL - No es posible, y es peligroso
+2026-12-30 18:52:04,683 - DEBUG - Intentando dividir dos numeros 5 entre 0
+2026-12-30 18:52:04,683 - ERROR - No es posible dividir entre zero.
+2026-12-30 18:52:04,683 - DEBUG - Intentando dividir dos numeros 5 entre 6
+2026-12-30 18:52:04,683 - INFO - Division correcta, resultado: 0.8333333333333334
+2026-12-30 18:52:04,683 - DEBUG - Intentando dividir dos numeros 250 entre 2
+2026-12-30 18:52:04,683 - WARNING - Numeros fuera de los limites admitidos
+2026-12-30 18:52:04,683 - DEBUG - Intentando dividir dos numeros 5 entre as
+2026-12-30 18:52:04,683 - CRITICAL - No es posible, y es peligroso
+2026-12-30 18:52:04,683 - DEBUG - Intentando dividir dos numeros 5 entre 0
+2026-12-30 18:52:04,683 - ERROR - No es posible dividir entre zero.
+2026-12-30 18:52:17,325 - DEBUG - Intentando dividir dos numeros 5 entre 6
+2026-12-30 18:52:17,325 - INFO - Division correcta, resultado: 0.8333333333333334
+2026-12-30 18:52:17,325 - DEBUG - Intentando dividir dos numeros 250 entre 2
+2026-12-30 18:52:17,325 - WARNING - Numeros fuera de los limites admitidos
+2026-12-30 18:52:17,325 - DEBUG - Intentando dividir dos numeros 5 entre as
+2026-12-30 18:52:17,325 - CRITICAL - No es posible, y es peligroso
+2026-12-30 18:52:17,325 - DEBUG - Intentando dividir dos numeros 5 entre 0
+2026-12-30 18:52:17,325 - ERROR - No es posible dividir entre zero.
+2026-12-30 18:52:17,325 - DEBUG - Intentando dividir dos numeros 5 entre 6
+2026-12-30 18:52:17,325 - INFO - Division correcta, resultado: 0.8333333333333334
+2026-12-30 18:52:17,325 - DEBUG - Intentando dividir dos numeros 250 entre 2
+2026-12-30 18:52:17,325 - WARNING - Numeros fuera de los limites admitidos
+2026-12-30 18:52:17,325 - DEBUG - Intentando dividir dos numeros 5 entre as
+2026-12-30 18:52:17,325 - CRITICAL - No es posible, y es peligroso
+2026-12-30 18:52:17,326 - DEBUG - Intentando dividir dos numeros 5 entre 0
+2026-12-30 18:52:17,326 - ERROR - No es posible dividir entre zero.
+2026-12-30 18:52:18,230 - DEBUG - Intentando dividir dos numeros 5 entre 6
+2026-12-30 18:52:18,230 - INFO - Division correcta, resultado: 0.8333333333333334
+2026-12-30 18:52:18,230 - DEBUG - Intentando dividir dos numeros 250 entre 2
+2026-12-30 18:52:18,230 - WARNING - Numeros fuera de los limites admitidos
+2026-12-30 18:52:18,230 - DEBUG - Intentando dividir dos numeros 5 entre as
+2026-12-30 18:52:18,230 - CRITICAL - No es posible, y es peligroso
+2026-12-30 18:52:18,230 - DEBUG - Intentando dividir dos numeros 5 entre 0
+2026-12-30 18:52:18,230 - ERROR - No es posible dividir entre zero.
+2026-12-30 18:52:18,230 - DEBUG - Intentando dividir dos numeros 5 entre 6
+2026-12-30 18:52:18,230 - INFO - Division correcta, resultado: 0.8333333333333334
+2026-12-30 18:52:18,230 - DEBUG - Intentando dividir dos numeros 250 entre 2
+2026-12-30 18:52:18,230 - WARNING - Numeros fuera de los limites admitidos
+2026-12-30 18:52:18,231 - DEBUG - Intentando dividir dos numeros 5 entre as
+2026-12-30 18:52:18,231 - CRITICAL - No es posible, y es peligroso
+2026-12-30 18:52:18,231 - DEBUG - Intentando dividir dos numeros 5 entre 0
+2026-12-30 18:52:18,231 - ERROR - No es posible dividir entre zero.
+2026-12-30 18:53:36,821 - DEBUG - Intentando dividir dos numeros 5 entre 6
+2026-12-30 18:53:36,821 - INFO - Division correcta, resultado: 0.8333333333333334
+2026-12-30 18:53:36,821 - DEBUG - Intentando dividir dos numeros 250 entre 2
+2026-12-30 18:53:36,821 - WARNING - Numeros fuera de los limites admitidos
+2026-12-30 18:53:36,821 - DEBUG - Intentando dividir dos numeros 5 entre as
+2026-12-30 18:53:36,821 - CRITICAL - No es posible, y es peligroso
+2026-12-30 18:53:36,821 - DEBUG - Intentando dividir dos numeros 5 entre 0
+2026-12-30 18:53:36,821 - ERROR - No es posible dividir entre zero.

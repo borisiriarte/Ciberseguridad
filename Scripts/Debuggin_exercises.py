@@ -1,6 +1,10 @@
 import logging
 import os
 from pathlib import Path
+import math
+
+os.chdir(rf"{os.getcwd()}\Scripts\Debugging" )
+debuggin_folder_path = os.getcwd()
 
 #_ ---------------------------------------------------
 #_ 1. Configurar logging básico en consola con level=DEBUG y
@@ -8,22 +12,82 @@ from pathlib import Path
 #_    Emite un mensaje de cada nivel: DEBUG, INFO, WARNING,
 #_    ERROR y CRITICAL.
 #_ ---------------------------------------------------
+logging.basicConfig(
+    level=logging.DEBUG,
+    format="%(asctime)s - %(levelname)s - %(message)s",
+    filename= rf"{debuggin_folder_path}\Logs\record_1.log"
+)
 
+def divide(a, b) -> float:
+    logging.debug(f"Intentando dividir dos numeros {a} entre {b}")
+    if not isinstance(a, (int, float)) or not isinstance(b, (int, float)):
+        logging.critical(f"No es posible, y es peligroso")
+        return math.nan
+
+    if a > 200 or b <-6:
+        logging.warning(f"Numeros fuera de los limites admitidos")
+
+    return float(a / b)
+
+try:
+    result = divide(5,6)
+    logging.info(f"Division correcta, resultado: {result}")
+    divide(250, 2)
+    divide(5,"as")
+    divide(5,0)
+except ZeroDivisionError:
+    logging.error("No es posible dividir entre zero.")
 
 #_ ---------------------------------------------------
 #_ 2. Cambia el nivel de basicConfig a WARNING y vuelve a
 #_    emitir los 5 niveles. Comprueba cuáles se muestran y
 #_    cuáles se ocultan.
 #_ ---------------------------------------------------
+# # logging.basicConfig(
+# #     level=logging.WARNING,
+# #     format="%(asctime)s - %(levelname)s - %(message)s",
+# #     filename= rf"{debuggin_folder_path}\Logs\record_2.log",
+# #     force=True
+# # )
 
+# def divide_a(a, b) -> float:
+#     logging.debug(f"Intentando dividir dos numeros {a} entre {b}")
+#     if not isinstance(a, (int, float)) or not isinstance(b, (int, float)):
+#         logging.critical(f"No es posible, y es peligroso")
+#         return math.nan
 
+#     if a > 200 or b <-6:
+#         logging.warning(f"Numeros fuera de los limites admitidos")
+
+#     return float(a / b)
+
+# try:
+#     result = divide_a(5,6)
+#     logging.info(f"Division correcta, resultado: {result}")
+#     divide_a(250, 2)
+#     divide_a(5,"as")
+#     divide_a(5,0)
+# except ZeroDivisionError:
+#     logging.error("No es posible dividir entre zero.")
 #_ ---------------------------------------------------
 #_ 3. Configura logging para que guarde los registros en un
 #_    archivo llamado 'practica.log' usando filename y
 #_    encoding='utf-8'. Emite 3 mensajes con tildes o 'ñ' y
 #_    verifica que el archivo se cree correctamente.
 #_ ---------------------------------------------------
+# logging.basicConfig(
+#     level=logging.DEBUG,
+#     format="%(asctime)s - %(levelname)s - %(message)s",
+#     filename= rf"{debuggin_folder_path}\Logs\practica.log",
+#     encoding="utf-8"
+# )
 
+# def creat_files_utf(msi, msw, mse):
+#     logging.info(f"Mensaje exitoso: {msi}")
+#     logging.warning(f"Es mensaje seria bueno echarle un ojo: {msw}")
+#     logging.error(f"Error inminente por el mensaje: {mse}")
+
+# creat_files_utf("Configuración iniciada", "Señal recibida", "Operación exitosa")
 
 #_ ---------------------------------------------------
 #_ 4. Usa pathlib (Path(__file__).parent / 'Logs') para
@@ -31,8 +95,18 @@ from pathlib import Path
 #_    'app.log' usando filemode='w' para que se limpie en
 #_    cada ejecución.
 #_ ---------------------------------------------------
+folder_4_path = Path(__file__).parent
+log_1_path = folder_4_path / "Debugging"/ "Logs_1"
+log_1_path.mkdir(exist_ok=True)
 
+logging.basicConfig(
+    level=logging.DEBUG,
+    format="%(asctime)s - %(levelname)s - %(message)s",
+    filename= log_1_path / "app.log",
+    # filemode= "w"
+)
 
+logging.warning("This shit is gonna break down")
 #_ ---------------------------------------------------
 #_ 5. Crea una función convertir_edad(texto: str) -> int que
 #_    registre con logging.debug el valor recibido usando !r,
@@ -40,6 +114,19 @@ from pathlib import Path
 #_    logging.error. Pruébala con '25', ' 30 ' y 'hola'.
 #_ ---------------------------------------------------
 
+def convert_age(text:str) -> int:
+    logging.debug(f"Intentando convertir str a int: {text!r}")
+    value = int(text)
+
+    return value
+
+try:
+    p = convert_age("25")
+    convert_age("30")
+    convert_age("Hola")
+
+except ValueError:
+    logging.error("No se puedo convertir a numero entero")
 
 #_ ---------------------------------------------------
 #_ 6. Encuentra y corrige el bug de tipos: pide o define tres
@@ -48,6 +135,15 @@ from pathlib import Path
 #_    a paso o logging.debug para ver el tipo con type().
 #_ ---------------------------------------------------
 
+def type_bug_error(a:str , b:str, c:str) -> int:
+    logging.debug(f"Antes: a={a!r} {type(a)}, b={b!r} {type(b)}, c={c!r} {type(c)} ")
+
+    suma = int(a) + int(b) + int(c)
+    logging.debug(f"Después -> suma={suma!r} {type(suma)}")
+
+    return suma
+
+type_bug_error("34", "54", "7")
 
 #_ ---------------------------------------------------
 #_ 7. Escribe una función validar_puerto(texto: str) -> int
@@ -56,6 +152,24 @@ from pathlib import Path
 #_    Pruébala con '443', '0', '70000' y 'ssh'.
 #_ ---------------------------------------------------
 
+def validar_puerto(text:str) -> int:
+    logging.debug(f"Intentando validar puerto {text!r}")
+    puerto = int(text)
+
+    if puerto < 1 or puerto > 65535:
+        logging.warning(f"Puerto fuera de rango estandar: {puerto}")
+
+    return puerto
+
+try:
+    p = validar_puerto("443")
+    logging.info("-------------------------")
+    logging.info(f"Puerto valido cargado: {p}")
+    validar_puerto("0")
+    validar_puerto("70000")
+    validar_puerto("ssh")
+except ValueError:
+    logging.error("No se puedo validar el puerto")
 
 #_ ---------------------------------------------------
 #_ 8. Crea una función retirar(saldo, monto) usando assert
@@ -64,7 +178,8 @@ from pathlib import Path
 #_    Captúrala con try/except AssertionError y ejecútala
 #_    primero normal y luego desde terminal con: python -O
 #_ ---------------------------------------------------
-
+def withdraw_bank_balance(balance, amount):
+    assert balance >= 0, f"Initial balance must be higher than zero"
 
 #_ ---------------------------------------------------
 #_ 9. Escribe un bucle for de 1 a 1000 que acumule una suma

@@ -1,0 +1,34 @@
+2026-12-30 19:39:44,126 - WARNING - This shit is gonna break down
+2026-12-30 19:45:06,289 - WARNING - This shit is gonna break down
+2026-12-30 19:45:06,289 - DEBUG - Intentando convertir str a int: '25'
+2026-12-30 19:45:06,289 - DEBUG - Intentando convertir str a int: '30'
+2026-12-30 19:45:06,289 - DEBUG - Intentando convertir str a int: 'Hola'
+2026-12-30 19:45:06,289 - ERROR - No se puedo convertir a numero entero
+2026-12-30 20:00:54,726 - WARNING - This shit is gonna break down
+2026-12-30 20:00:54,726 - DEBUG - Intentando convertir str a int: '25'
+2026-12-30 20:00:54,726 - DEBUG - Intentando convertir str a int: '30'
+2026-12-30 20:00:54,726 - DEBUG - Intentando convertir str a int: 'Hola'
+2026-12-30 20:00:54,726 - ERROR - No se puedo convertir a numero entero
+2026-12-30 20:01:32,619 - WARNING - This shit is gonna break down
+2026-12-30 20:01:32,620 - DEBUG - Intentando convertir str a int: '25'
+2026-12-30 20:01:32,620 - DEBUG - Intentando convertir str a int: '30'
+2026-12-30 20:01:32,620 - DEBUG - Intentando convertir str a int: 'Hola'
+2026-12-30 20:01:32,620 - ERROR - No se puedo convertir a numero entero
+2026-12-30 20:01:32,620 - DEBUG - Antes: a='34' <class 'str'>, b='54' <class 'str'>, c='7' <class 'str'> 
+2026-12-30 20:01:32,620 - DEBUG - Después -> suma=95 <class 'int'>
+2026-12-30 20:06:57,789 - WARNING - This shit is gonna break down
+2026-12-30 20:06:57,789 - DEBUG - Intentando convertir str a int: '25'
+2026-12-30 20:06:57,789 - DEBUG - Intentando convertir str a int: '30'
+2026-12-30 20:06:57,789 - DEBUG - Intentando convertir str a int: 'Hola'
+2026-12-30 20:06:57,789 - ERROR - No se puedo convertir a numero entero
+2026-12-30 20:06:57,789 - DEBUG - Antes: a='34' <class 'str'>, b='54' <class 'str'>, c='7' <class 'str'> 
+2026-12-30 20:06:57,789 - DEBUG - Después -> suma=95 <class 'int'>
+2026-12-30 20:06:57,789 - DEBUG - Intentando validar puerto '443'
+2026-12-30 20:06:57,789 - INFO - -------------------------
+2026-12-30 20:06:57,789 - INFO - Puerto valido cargado: 443
+2026-12-30 20:06:57,789 - DEBUG - Intentando validar puerto '0'
+2026-12-30 20:06:57,789 - WARNING - Puerto fuera de rango estandar: 0
+2026-12-30 20:06:57,789 - DEBUG - Intentando validar puerto '70000'
+2026-12-30 20:06:57,789 - WARNING - Puerto fuera de rango estandar: 70000
+2026-12-30 20:06:57,789 - DEBUG - Intentando validar puerto 'ssh'
+2026-12-30 20:06:57,789 - ERROR - No se puedo validar el puerto
